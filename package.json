@@ -1,0 +1,30 @@
+{
+  "name": "spec-tether",
+  "version": "0.1.0",
+  "description": "Detect stale OpenSpec references in TanStack Oracles and acceptance tests.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "spec-tether": "src/cli.js"
+  },
+  "files": [
+    "src"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "repository": "github:CWashington98/spec-tether",
+  "scripts": {
+    "test": "node --test test/*.test.js && vitest run --root example"
+  },
+  "dependencies": {
+    "typescript": "5.9.3"
+  },
+  "devDependencies": {
+    "@tanstack/oracles": "0.0.11",
+    "fast-check": "4.11.1",
+    "prettier": "3.6.2",
+    "vite": "7.3.8",
+    "vitest": "4.1.11"
+  }
+}
